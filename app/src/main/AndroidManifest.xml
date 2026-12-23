@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" android:required="true" />
+    <uses-feature android:name="android.hardware.sensor.gyroscope" android:required="true" />
+    <application>
+        <meta-data android:name="org.godotengine.plugin.v2.HandTracking"
+            android:value="com.colosso.handtracking.HandTrackingPlugin" />
+    </application>
+</manifest>
